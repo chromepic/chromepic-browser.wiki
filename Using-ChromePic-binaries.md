@@ -7,6 +7,6 @@ These instructions have been tested on Ubuntu 14.04.5 LTS.
     `export CHROME_DEVEL_SANDBOX=/[path to downloaded files]/chrome-devel-sandbox`
 4. Run ChromePic: `./chrome`
 5. ChromePic captures screenshots, DOM snapshots and data about user input events:
-    * Screenshots are output in `~/snapshots` directory
-    * DOM snapshots are output in `~/dom_snapshots` directory
+    * Screenshots are output in `~/snapshots` directory. This directory is created if it doesn't exist.
+    * DOM snapshots are output in `~/dom_snapshots` directory. This directory is created if it doesn't exist.
     * The user input event data along with other logs are printed to `stdout`.
